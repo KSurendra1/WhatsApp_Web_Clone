@@ -1,0 +1,11 @@
+{
+  "meta_msg_id": "msg_12345",
+  "wa_id": "1234567890",
+  "from": "1234567890",
+  "to": "business",
+  "text": "Hello, I need help with my order",
+  "timestamp": "2024-01-15T10:30:00.000Z",
+  "status": "delivered",
+  "type": "text",
+  "direction": "inbound"
+}
